@@ -1,0 +1,13 @@
+{
+  "name": "165-minutes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "길음에서 마포까지, 165분의 이동을 읽는 한국어 인터랙티브 기사",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
