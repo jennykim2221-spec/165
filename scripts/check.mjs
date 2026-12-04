@@ -15,6 +15,12 @@ for (const match of html.matchAll(/href="#([^"]+)"/g)) {
 }
 assert.equal((html.match(/data-photo="/g) || []).length, 15);
 assert.equal((html.match(/data-note="/g) || []).length, 31);
+assert.equal((html.match(/data-criterion="/g) || []).length, 6);
+assert.equal((html.match(/class="map-annotation stop-annotation"/g) || []).length, 13);
+assert.equal((html.match(/class="map-annotation event-annotation"/g) || []).length, 12);
+assert.match(html, /class="font-six"/);
+assert.doesNotMatch(html, /id="six-ring"/);
+assert(html.indexOf('class="cover-scroll"') < html.indexOf('class="transit-prologue"'));
 assert.match(html, /prefers-reduced-motion/);
 assert.match(html, /https:\/\/news\.seoul\.go\.kr\/traffic\/archives\/31616/);
 console.log('Article checks passed.');
