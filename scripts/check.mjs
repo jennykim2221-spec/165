@@ -20,6 +20,8 @@ assert.equal((html.match(/class="chapter-stage"/g)||[]).length,7);
 assert.match(html,/class="photo-connector"/);
 assert.equal((html.match(/class="photo-main"/g)||[]).length,7);
 assert.match(html,/const photoLibrary=/);
+assert.match(html,/class="photo-view-cone"/);
+assert.match(html,/class="ending-beat"/);
 assert.doesNotMatch(html,/사진을 넣을 자리/);
 assert.match(html,/class="position-dot"/);
 assert.doesNotMatch(html.match(/<g class="route-person"[^>]*>[\s\S]*?<\/g>/)[0],/<path/);
