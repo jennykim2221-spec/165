@@ -23,6 +23,8 @@ assert.equal((html.match(/class="photo-main"/g)||[]).length,14);
 assert.match(html,/const photoLibrary=/);
 assert.match(html,/class="photo-view-cone"/);
 assert.match(html,/class="ending-beat"/);
+assert.equal((html.match(/class="section-summary"/g)||[]).length,7);
+assert.equal((html.match(/class="intro-accent"/g)||[]).length,2);
 assert.doesNotMatch(html,/사진을 넣을 자리/);
 assert.match(html,/class="position-dot"/);
 assert.doesNotMatch(html.match(/<g class="route-person"[^>]*>[\s\S]*?<\/g>/)[0],/<path/);
