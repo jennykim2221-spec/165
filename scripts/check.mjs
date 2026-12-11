@@ -14,5 +14,8 @@ assert.match(html,/prefers-reduced-motion/);
 assert.match(html,/GPS 궤적·정지 지점의 정확한 위치 미확인/);
 assert.match(html,/class="geo-map"/);
 assert.match(html,/class="cover-person"/);
+assert.equal((html.match(/class="motion-stage"/g)||[]).length,2);
+assert.match(html,/class="position-dot"/);
+assert.doesNotMatch(html.match(/<g class="route-person"[^>]*>[\s\S]*?<\/g>/)[0],/<path/);
 assert.match(html,/편도 수치가 아니다/);
 console.log('SVG article checks passed.');
