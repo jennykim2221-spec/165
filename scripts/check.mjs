@@ -19,5 +19,5 @@ assert.match(html,/class="cover-person"/);
 assert.equal((html.match(/class="motion-stage"/g)||[]).length,2);
 assert.match(html,/class="position-dot"/);
 assert.doesNotMatch(html.match(/<g class="route-person"[^>]*>[\s\S]*?<\/g>/)[0],/<path/);
-assert.match(html,/편도 수치가 아니다/);
+assert.doesNotMatch(html,/지도는 OpenStreetMap의 실제 지리 좌표와 보행 도로를 사용했다/);
 console.log('SVG article checks passed.');
