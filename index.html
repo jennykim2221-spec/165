@@ -112,21 +112,19 @@ ul.section-summary li{display:flex;align-items:center;min-height:var(--tag-heigh
 .map-milestone[hidden]{display:none}
 @media(max-width:700px){.reading-bar .bar-track{height:4px}.reading-bar .bar-labels{font-size:9px;margin-top:4px}.route-bar-stop[data-stop="6"] b{display:none}.route-bar-stop[data-stop="6"]::after{content:"·"}.map-milestone{top:5px;left:4px;padding:2px 4px;font-size:11px;max-width:calc(100% - 8px)}}
 </style><style>
-:root{--milestone-green:#13734e;--milestone-green-dark:#0d573b}
+:root{--milestone-accent:#ff5100;--milestone-label:#8c310d}
 .reading-bar .bar-track{gap:0;background:#dededb;border-radius:2px;overflow:hidden}
 .route-bar-segment,.route-bar-segment i{border-radius:0}
 .reading-bar .route-bar-stop:not(.passed):not(.current){color:#666;opacity:1}
 .reading-bar .route-bar-stop.passed:not(.current){color:#454545;opacity:.62}
 .reading-bar .route-bar-stop.current{opacity:1}
-.geo-map .milestone-ring{stroke:var(--milestone-green)}
-.geo-map .milestone-active .station{fill:var(--milestone-green);stroke:var(--milestone-green)}
-.geo-map .milestone-active text,.map-milestone{color:var(--milestone-green-dark);fill:var(--milestone-green-dark)}
-.map-milestone{border-color:var(--milestone-green)}
+.geo-map .milestone-ring{stroke:var(--milestone-accent)}
+.geo-map .milestone-active .station{fill:var(--milestone-accent);stroke:var(--milestone-accent)}
+.geo-map .milestone-active text,.map-milestone{color:var(--milestone-label);fill:var(--milestone-label)}
+.map-milestone{border-color:var(--milestone-accent)}
 </style><style>
-.geo-map .arrival-ripple{fill:none;stroke:var(--milestone-green);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;pointer-events:none}
+.geo-map .arrival-ripple{fill:none;stroke:var(--milestone-accent);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;pointer-events:none}
 .geo-map .milestone-arrived .arrival-ripple{animation:station-arrival .65s cubic-bezier(.2,.65,.35,1) both}
-.geo-map .arrival-active.position-dot,.geo-map.arrival-active .position-dot{fill:var(--milestone-green)}
-.geo-map.arrival-active .position-halo{fill:var(--milestone-green);stroke:var(--milestone-green)}
 @keyframes station-arrival{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(2.5)}}
 @media(prefers-reduced-motion:reduce){.geo-map .milestone-arrived .arrival-ripple{animation:none;opacity:1}}
 </style><style>.intro-art{width:100%;margin:0;padding:0}.intro-art img{display:block;width:1728px;max-width:100%;height:auto;margin:0 auto}</style><style>
